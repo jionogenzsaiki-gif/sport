@@ -763,3 +763,17 @@ http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8
 #EXTGRP:RELIGION
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
 http://op-flashcon-digdayahd-1.dens.tv/h/h15/index.m3u8
+
+RALAM CHANNEL
+
+
+#Bioskop Indonesia
+#EXTINF:-1 tvg-id="Bioskop Indonesia.id" tvg-name="Bioskop Indonesia.id" tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEjz71YkfqK2l8ypIT3uhNAE-uAra9DWryZKuY5WwgH6Pu7VH1z7hRiSc3cEasRmJ5iQBACGUIzvdj_U892e8lL6D2fDb68it258lPzvdAsTiQNI45t7hcrSVZqxqfQLRWMZJvNlNQTs1ZAcL0uIQcWdjztl9L4dXtG8LE2_rshEA49hQ3Va0IYuZcRPVRG9=w945-h600-p-k-no-nu" group-title="Bioskop Indinesia", Bioskop Indonesia
+#KODIPROP:inputstreamaddon=inputstream.adaptive 
+#KODIPROP:inputstream.adaptive.manifest_type=dash 
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"5KI1mwVWM5nx2a385kFySg", "kid":"aWRrdV8xMDAwMDAwMDAwMA" } ], "type":"temporary" }
+#KODIPROP:inputstream.adaptive.license_key=69646b755f3130303030303030303030:e4a2359b05563399f1d9adfce641724a
+https://cdn08jtedge.indihometv.com/dassdvr/130/bioskopindonesia/manifest.mpd
+
+
