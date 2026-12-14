@@ -1,158 +1,46 @@
-#EXTM3U url-tvg="https://astatv.karaa.web.id/api/epg.xml" x-tvg-url="https://astatv.karaa.web.id/api/epg.xml"
-#EXTINF:-1 tvg-id="4640" tvg-name="VIVO D-Sports 2 AR" tvg-logo="https://astatv.karaa.web.id/api/lg?t=XF3D_qkairyDi6JPH_vyTsx1jQRwBvXwDOUdlUHehBjgqF2Xa0fSriRzbIUlZ7c76D4y9NGjoDyL-BwO5h6S4NCUAPx48CfqBTJuWZi6dZay2yqTnusQw_G-lFRP7Y3VfULz-fUWpfEdexoBJOawZb71mMN-ZghN0CuXyw7hvwMPHjEU6Fh0WZZywIm6I6m_ZwN2B35XgOz_LYSROsJssJveyMY-dY4newRPP2XgZm8" group-title="Argentina - Sports",VIVO D-Sports 2 AR
-https://astatv.karaa.web.id/api/s/4640.mpd
-#EXTINF:-1 tvg-id="5406" tvg-name="VIVO D-Sports+ 1" tvg-logo="https://astatv.karaa.web.id/api/lg?t=d3kgLZ3rNTcHsL2KTOKj5bYh1OTVLZsuT-GA7RKD7-ANivMGQ-nlGrISmEOPpRv3FhyU2CL6apbZMDxBrMrGPweJ5xUzAVcLRpDLrZW385GJGb4hKuRe7DXePxtGCOd0OVVa4HiOl4hbLc2Kkc0kkJzf4wwp-RTTK1PQKuTOUpxIuJMzdsYgjf_BKrLnjo9fOb7akjhyhezhY1Zw4H7c6AmaciyCjijA51Erjv4-uBQ" group-title="Argentina - Sports",VIVO D-Sports+ 1
-https://astatv.karaa.web.id/api/s/5406.mpd
-#EXTINF:-1 tvg-id="5134" tvg-name="VIVO D-Sports+ 2" tvg-logo="https://astatv.karaa.web.id/api/lg?t=0JgiumoKdM74TNfGHWQnqNSVJvjF5dHgmxTK8WT89m9XYmnW42Umshy2iXBN97hKw1D7ceSuL4mCHcwUDyb-GN4aS0gfzlfv8IRWCFVxKQVIoDjTBcHNLeV-2gox-1aiNdy4CRsPQ1m3excoBWfO1Se0dzN5v1UWnlQej3jIaPpIoqaiRIetKBBebJxUvfR_9EfEVFVuojSPDNonBAsSg1FyJuvSio2H06OjrxPTShM" group-title="Argentina - Sports",VIVO D-Sports+ 2
-https://astatv.karaa.web.id/api/s/5134.mpd
-#EXTINF:-1 tvg-id="5198" tvg-name="Discovery Channel Asia" tvg-logo="https://astatv.karaa.web.id/api/lg?t=FtsuVQvhU1mtGblDyHABAQ7vMy_50tyav_K4E3xgOppyM34ryViDuOs--tqP1zIR9FhZ-MXVlzNDvgjvWQJHcSoAhUt9g2_31d3KjScfWvwgSjcqQMZTFlaydZUfTM_lr1t-N1-NCKdj6wx4fQ0XRQzCWp8ZtYsgQ2qoJxdfZWVauyA2DIbz9mc0Zl-YWJEA0z5mhNgBw71M_50IGfW7-q3MrVLTdwBDad07gb9AdVQ" group-title="Australia - Knowledge",Discovery Channel Asia
-https://astatv.karaa.web.id/api/s/5198.mpd
-#EXTINF:-1 tvg-id="3008" tvg-name="10 Bold Adelaide" tvg-logo="https://astatv.karaa.web.id/api/lg?t=OvjkrFkpzV8sE04Be-14MMQ-pFtlPZikTHY8yAMCA4KvHwcWkqCPrDTl1DNeII8xyoZnpkGPAWA1L-CwmcyYCs86DQjU7M-KkiNsXnvjq3z9J1HKaU10s0JFPPg6ylt1qttPDy5DW_8CSqll_fVDxowc_hYPxEFqffta3CdmlmcCtC5GhbUGFIZfGxwCfmTLf9NaCxF-GG50yrXnPz3-510gQmmeX2KCbXT6fpacf7o" group-title="Australia - Uncategorized",10 Bold Adelaide
-https://astatv.karaa.web.id/api/s/3008.m3u8
-#EXTINF:-1 tvg-id="3013" tvg-name="2GB Sydney" tvg-logo="https://astatv.karaa.web.id/api/lg?t=k2N6q4X1YjVCKFUsm-M9IhyBhLUXysDAat-DCy1kjtTpKUb7W2gRgXpVt_AekusouHJ24-3CBQukwpNO3et4RJWZKKqXEQctQLkZMNlVBciTTjtr79ZNKH9J3y-pLlTJEW9EC2Xz5kgknHIJsNIm_yjncgedJhRHyDoHdMpu1IX6Z3yCu38-BC7Tf_Its9c-raW87UNiaUYg-V50vLMcgp65oIbkDq9akWwSvy_kltU" group-title="Australia - Uncategorized",2GB Sydney
-https://astatv.karaa.web.id/api/s/3013.m3u8
-#EXTINF:-1 tvg-id="3014" tvg-name="6PR Perth" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3r854wRnuDe1p5s-RlxoxYhTt81_8veybZWltKrxjSK1-PtgZdRyO5Wt9RahXO5aPMhwVys-8NXj0tiLJW-Wft8apVkOqyZeGVj5JFeYHx4wvr419ZrEYbjXwMGLm0jTRnxpTgECX4rAsoeBeW3FVN4qPf-gMCnaTqBuAVY5Nl4rE9dS-46hZoPonOARhtYjipgfTRq21kyWGIpLljiqaVhV-fApFg-jB8Ez_wNr4gc" group-title="Australia - Uncategorized",6PR Perth
-https://astatv.karaa.web.id/api/s/3014.m3u8
-#EXTINF:-1 tvg-id="3009" tvg-name="BBC News Asia Pacific" tvg-logo="https://astatv.karaa.web.id/api/lg?t=z0AJn6qLkxfK1HH-xRVBpAx-pa-uP3D-_sYga044PM-yroI2CTPuDVWeKlBOCfONx-RwUconrjpJHxAPafEBl_misRAMvK_zDADQjsj43SqAOHaMlUKt6Nt3cMOFqXDdfNpkO5KnXnFcQN7SXvLHJ2f6wZM0P59RdpME4rHFrH6zePaRVpICCywz2M3DtHsaLnJaDp_548U9xZ6lzaKyw77lwtCt27rQvgBpKMti-S4" group-title="Australia - Uncategorized",BBC News Asia Pacific
-https://astatv.karaa.web.id/api/s/3009.m3u8
-#EXTINF:-1 tvg-id="3019" tvg-name="Expo Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=-Y6n8Z_488O6BvaFg__H_wxs41_nvmhYj76A7IOfuQatYagBmmMg_J3eHSwSApnfJXSeNbajluFxa4ZKx5JCYs7H0jID5rw-rRNnXXZe-wC8yNJmWPJKhW5BBFDI8KBIUyyyXBBC3jLMhKfghsRWEj-Xt66o_iVWGRFf1VkKtHtrFXww4pJlz11MojEG45EOV13pcmzg6rLQKlV7H4mlvgDFTZA8Dx_RZQKUubp-m78" group-title="Australia - Uncategorized",Expo Channel
-https://astatv.karaa.web.id/api/s/3019.m3u8
-#EXTINF:-1 tvg-id="3016" tvg-name="Sky News Extra 1" tvg-logo="https://astatv.karaa.web.id/api/lg?t=5ilJVUzcGbZ_0gpGDueB8dZ_CZMPQK8Uwufmn40whIMVUj7jhkU9LGz4Q4-KdWSnRj6riKgp1UObOp6vomklJVRk_xvnqSC_uQpSR8229JMphNUwXh5yTfYZA3rKJnrhHmNSYiayX0N0eTupgpUixah1ZMbP0OJCHJKwji9qrBz4TeQUWdDYZ89XhAOA4IfsafNJJRjq8ddvk_4RsdF-MLWjXCBh0sMCoSE5O6nBg1A" group-title="Australia - Uncategorized",Sky News Extra 1
-https://astatv.karaa.web.id/api/s/3016.m3u8
-#EXTINF:-1 tvg-id="3017" tvg-name="Sky News Extra 2" tvg-logo="https://astatv.karaa.web.id/api/lg?t=SpV3IJnPLtzLIIA8yCRCOK2DwtoL0e-LvyV48FR5VrW8gYxBTvdwLX8GI7m1UoYeHSBQgQMWh3nwGXr9FlqE5VVHoKDfcZbKaBjeMLh4QGBz7ndHoreXEl4lfnQfrUgTLu5g6W2ZKZV1jSopvh1SBsxnf7qZ2mgQMjPpaHfqyT-ySat_Ab-kcnPSwaIrbrYffxPckLh69z4T6jqRi8xexy1YPiZb9y4xLcp3NbL64HU" group-title="Australia - Uncategorized",Sky News Extra 2
-https://astatv.karaa.web.id/api/s/3017.m3u8
-#EXTINF:-1 tvg-id="3018" tvg-name="Sky News Extra 3" tvg-logo="https://astatv.karaa.web.id/api/lg?t=S6CAjp3mNZru159DZj7rngmH6-VKDsqlnzwJ9oU99lEllMmOGuFVTOAg9I0BW2UVj84xEDaN4FHVbZb2MGWRX-S92Racux2kcnZWU-s4sfYChz7dQ9EnFHG59D2aqAqOfj0kW7J8smBl6hQe71D3L568ujr7biK5LOwz739uK00xAU4xX6aoe5CGvSOsCAKlxl7XpG5HfmULrGjl0e_XYUFg8hx4yTr_mqdOx7xULO0" group-title="Australia - Uncategorized",Sky News Extra 3
-https://astatv.karaa.web.id/api/s/3018.m3u8
-#EXTINF:-1 tvg-id="3025" tvg-name="TVSN" tvg-logo="https://astatv.karaa.web.id/api/lg?t=xaopX6jR89oP6lxTEcYwpcvj6fF26ADLnUh_w0cmXNz7KcSWZZajWBfQj_Qs7vS3NFa62qW3w0dE1zfFh2LS_1IvXzH1EKKXxohVoOCocf1u7KCzshWcnNHPDGIstV44knRHUCFJd5T8qV7nmduyIlWgmJZF7O_1SIteNvcilMXQ-j2kXIknbyEytHNGIUiDHZQnb-PtthHUniuX95ipoIk_0QTp9-znCPxDfxgqj_8" group-title="Australia - Uncategorized",TVSN
-https://astatv.karaa.web.id/api/s/3025.m3u8
-#EXTINF:-1 tvg-id="298" tvg-name="Adesso TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=fnE0UkrsmqM0MtzzIU3SafD729rE3RDU5kD0ji6UNlsoTat5nnBes2Ycgc2AIWetyYB0bTva_uMJWeCNGy4stQ2P0UyjN9RpZdNsaWLG1BRNkbGetQVHQg6TiXRJX10KoVvDIS-JArfC7-RnXbmoOsrlhD4LoguH2XsoYf95WHmzlRlwZIiiGwMJ5b34D5rCqsWmPXViQGJ1-xdvraCXfWzlLWSlHBk6eZGjn0AG9kU" group-title="Brazil - Uncategorized",Adesso TV
-https://astatv.karaa.web.id/api/s/298.m3u8
-#EXTINF:-1 tvg-id="304" tvg-name="Canal 38" tvg-logo="https://astatv.karaa.web.id/api/lg?t=XkpvOAzX0wx4RIV3ySjIkd0Xp6MTN9bJCe_cR1CX52CoSSMA3ddZsn8uhUB6ycZyrEd9_RqVdgaFlmtlqly_W-LKcnVhL2pVX9jUSRhEBUcHajWcCoc1JRnD-CjHPD7D4fVHgrMsErTfAxViLbP2mVt3_Cs7JgIMxFCkCxyIi3xp4SySLg5baso5E8gHt3t6T7eX4lrpa-QAgB6Rby2lyTF34Cd9d5q76fhFfFYYKRY" group-title="Brazil - Uncategorized",Canal 38
-https://astatv.karaa.web.id/api/s/304.m3u8
-#EXTINF:-1 tvg-id="305" tvg-name="Canal Educação" tvg-logo="https://astatv.karaa.web.id/api/lg?t=uH3iXR9NkeQm-avP0gSpw1MTnbOJF5vwGYa2BBPUE0UJQ9YrguvG_Eet5Jv7oMP6Ihm2Apx9M0d3jCj9UN0rNzed0HU6Nifz--DT9wVPfYRQ7k1jrSXaeBsaq7hzRtheF2DHMVKimktoOjzV7zOQBMP22ehuiHkyz-5XTf8CSq32gCIQZQost9Gx1rvHOKGV141drPVUXLOlpvIqgzITfrEAA7_DUt1wfmApj2osUU0" group-title="Brazil - Uncategorized",Canal Educação
-https://astatv.karaa.web.id/api/s/305.m3u8
-#EXTINF:-1 tvg-id="306" tvg-name="Canal Gov" tvg-logo="https://astatv.karaa.web.id/api/lg?t=AqO4kyrPT3ITOt6oQwJs7j3GqN3OpSAjvq1_sUwE0zb3oGLlEoPSxqC5RIsbjunI3puHGiXKHOh3-sBdg0GlhUhwMvObym4TYAFXxsQqhuznh_tTBHLiNgOMNNAMS0tFF_aI6TciW-dHHUe3fptOgxySckKDhnDZvBaZWjee6fCgylBsBg-d8GFMIRdQ9Evgz2k9wcc8Olx2XqbPxVFk9sfIBDzkakp9tFFbm_tAOm4" group-title="Brazil - Uncategorized",Canal Gov
-https://astatv.karaa.web.id/api/s/306.m3u8
-#EXTINF:-1 tvg-id="301" tvg-name="Canal Rural" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3S17iydtfGpFl6VEUFmCSuE50qAQ5Mf9GsHYQc-Ijx0RzYze3HsAIgqNXlum6KwdpRjAO1dz9Xu0cvp8Of9FZNxkelcJfxsf-2xo1KZw7CYevbZ1RiN1R8IQKS9GtvMTY0sfRY7Nun-iMATcZuqHnGQAdjMzn5i27V_I6fExEQ5z9rSmkWbAPZ8KlUM7ON-oR1Mahk2RJi_uTmj4_Ou2_twP4RHeLvIQluZpfduu-_Y" group-title="Brazil - Uncategorized",Canal Rural
-https://astatv.karaa.web.id/api/s/301.m3u8
-#EXTINF:-1 tvg-id="312" tvg-name="Chroma TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Yq95w7k3Kbmnp95uUFMeYcSUXEPu0A19nNKJwfaYujJafKhPcjLBhVKd6jdmUKtv-cRoe4WHNJTCzquWkHdOST8mK2d0_vGdT1pU79ZYqEWqwcvjACJnN_CcUj_RxtrnAIhmWUG-JEYn4iIpkHSmy5mxgG5rKEg7L8CbfOlCIt2JhHV3ZrLJKTQyv28sRG7dcpdpw6GKnlEtH9pEfP9m7j2T9x38ZqelunVao7TXIVk" group-title="Brazil - Uncategorized",Chroma TV
-https://astatv.karaa.web.id/api/s/312.m3u8
-#EXTINF:-1 tvg-id="302" tvg-name="COM Brasil" tvg-logo="https://astatv.karaa.web.id/api/lg?t=k2H_Pz9C73RjNS-lFZp183b0YAoMwcBjNVBc2Lku-bKWywo6c0mvIMCh--O8pcx8GvxNg_ientms2vZpg-QjkYddm7HoMSJj_FTcp5wWKtiEvxtE1X2huGJ_Vgg-qdOMNMvOE30rB_w52-bcgOA6rMONaB5OAuPbYvrUxgslk-qyoP1IbruWwW_GsXGg07XKh6tfg8CTb8LBaUG7Phvyz25u7LrLoY84LzDvV4Pkk90" group-title="Brazil - Uncategorized",COM Brasil
-https://astatv.karaa.web.id/api/s/302.m3u8
-#EXTINF:-1 tvg-id="314" tvg-name="Demais TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=yXoviwKZ7SzObvQi3GUZSM5ldzKgONwZuIB3ItlOicJvj4wZZ8_s90D1DbqK0CAr1faOes8Nkdh4Ft29Eam8VFgqtgP3LUfuKO35knf8YPOdn9OburuEpw3Ol_U_gqdXZwSj9qbTgM5jET0ICs_qChnsq0EA44VcGqrZCD3QMjIPz09zLMGonuFWnFdFreCCNE5VrVDYmx_YI97mVlQbIG4OD-xSMvyB-4eSr-6qRTU" group-title="Brazil - Uncategorized",Demais TV
-https://astatv.karaa.web.id/api/s/314.m3u8
-#EXTINF:-1 tvg-id="313" tvg-name="Elemental Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=aCy6PNjxnmCMrccnbEEOpgKmbLi7-bvDx10vwKsn1jRP8A8R_dxgFPGyx3vzoivLzlHzBK8JGdGx0BFx9DWKDVu_fZO8tS9-o0KNTLWUeJTYglvPuUfKKr3Fsvi2pGCKplMhqIRE6-9agqElqpdfulwxxnv2EiG-Y8wAqS0pSMbfmGRoO6vUa92hnwtTGN_pS57qa-DJ8a5igWPIXprjMuSoyyDi3yIT0cZoMtxv7mM" group-title="Brazil - Uncategorized",Elemental Channel
-https://astatv.karaa.web.id/api/s/313.m3u8
-#EXTINF:-1 tvg-id="315" tvg-name="ElyTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=WG7mQIxrAB6hVVUJwpOuteDGWuZJdYdCnZoC3IuDptXIydX3dyrgSScnQLmuNfCthzmxBk4AbI6-XKb3ZVOruO5j4uPeOuTcYAUATvmXE3X_ppSKuJVRWGMqDHxibZkaVzTaEYvrQTUX4oBew7OwWmi4KPMu3GnmQvjg4N9hPqXBvv49hvUvb9Ak00MJMeAMVGrGCeM_qOpyN8lbqLWBHcGOaqs7Wx9cMgaWMAmSZMk" group-title="Brazil - Uncategorized",ElyTV
-https://astatv.karaa.web.id/api/s/315.m3u8
-#EXTINF:-1 tvg-id="316" tvg-name="Fala Litoral" tvg-logo="https://astatv.karaa.web.id/api/lg?t=JC3n9Oi4m3vbnUmD83eoaaGGQci7tDWGMNRRFONDZ2ul3IAPAXDhoa6XME4kk38yeMJiQtKDHYOZ4pRmnQqL_eBM_hJv_1UkMAnYtjejKB8L_bH5sAsGIDr8cD1SgJ2_Fl5_pGtlAQ5pXcC11JTbFWcR3b1i1C7NELBGKvc-MpwGS9XT-CP9kCx8K_P4FfW_op5aUDMJ1r8VqZbc7ToJs4lDsGktvcn9ueAoMbaVSJs" group-title="Brazil - Uncategorized",Fala Litoral
-https://astatv.karaa.web.id/api/s/316.m3u8
-#EXTINF:-1 tvg-id="317" tvg-name="ISTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=IDEnPK_pmsOrNIojR6bIJBDXMFxtZM74pRDjaMphCWkoemZkjBkOj_JUConaFylvP0WmtTh_-Pl--zQfG8xYHyd52K4WKQMK69vJjE87scwNmIGi-2prskv8_2-X9cQFm5ci-OdTkGXBLbCcwXRQ4M2iwGgPXU_3qz9GLs2_v3fO6zY6av9ZJqkjh7Tv1kyX8s1kYcFVmQKrwQ4jo1thDRQ4FBGiaERipGRY4iUX8ms" group-title="Brazil - Uncategorized",ISTV
-https://astatv.karaa.web.id/api/s/317.m3u8
-#EXTINF:-1 tvg-id="323" tvg-name="Nova Era TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=8HsFHPljaQl0xOg0lHHO7HhOc1mzoFZOJ9QK-tUCUbFCq9Ghxvqmof31tPekxWjS47gBn6K8S3jbin9qhN_B1N44U3sjTW4tnrsbZaVA8epI5sP2BdFJXg0scqBzrcyO62_1nN2WktKIf0OO8e1oB_ShZ165JDbmbP1GDneh76KXVhsBW90CIq-OXzpWXuIDK6NUQgJYO90_cQa4eYXSf3rkD_FzVy40h3nl5ChGaBE" group-title="Brazil - Uncategorized",Nova Era TV
-https://astatv.karaa.web.id/api/s/323.m3u8
-#EXTINF:-1 tvg-id="325" tvg-name="Novo Tempo" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4B4JMeKUoMn56qnF_TIhJGQ7C4VAPio_E-X1qfRTRHNzRayF1iFWJ044ruW3U8caJZuhdUNJzYdhH4GoLyYv9VucipC2laGHGtUoS-nP3GGaOAoyr4GvEZwYKE6-ysskWXFnFHisCndDOOSemiLzaZsW1VWA3bt3NAutanX82jyChSExXMwzjpFJKGdORXUzNmXimu1MHQFZXFfGv2u3ZLi_LCHEHH_kI7CpqAufAhM" group-title="Brazil - Uncategorized",Novo Tempo
-https://astatv.karaa.web.id/api/s/325.m3u8
-#EXTINF:-1 tvg-id="329" tvg-name="Perú Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=8IyPlSFUNipkH7KArVocf0yTXtyakzPvoH7Yop1NITlZ4KgrJk2wICI2a9N0q63lNQf_HP6Y8yJri-vEILr3K4aFOzETJzPPwQZ4viqxz9a3_7VLxOi-VlMCH0naxzXXrZtm0h4g4ianYXkOzpCXLBahMwn51IngYpqXsbYOokqs5PabRVSsbhRVXL7-xI09zMB7ryJnPdHEOYbMlA-pVHWbrdtyFNThV01fLTZXYoo" group-title="Brazil - Uncategorized",Perú Channel
-https://astatv.karaa.web.id/api/s/329.m3u8
-#EXTINF:-1 tvg-id="331" tvg-name="RecordTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=4MAN5Rht3PcU3lRjr4Rrr8Cf2Q9d8XRwl2uAAGF5esK1iV1l-ycMDVv9XrwHYI1PrKzBLZtG2oinappbGSjN8-KFpQdGeAXIm--R8NSlGy_fC18ZEQ2jFYe7J7wAvR9mjq5r7zK_hf8g7jLf8CIJFEc0lcoivQreE9bBB5Hw8bEHuCGOxiRyRK7WE9JMRDpctJWrR4OMtirIRY35gGfXTa0dlJwrrh7AHPE2a8ON6Bo" group-title="Brazil - Uncategorized",RecordTV
-https://astatv.karaa.web.id/api/s/331.m3u8
-#EXTINF:-1 tvg-id="332" tvg-name="Rede Brasil" tvg-logo="https://astatv.karaa.web.id/api/lg?t=gKx1foSRaaujyJBFEA9GIj-R7Nttj3Rbgd22J1BxtxG9G7OoKQXQraGu7hsrkG8ctQlzE6eK91WXcikLR4N2MOJpLhe4PNpLws4O2kNgObNLEsWs7iH0RkLq_Ea6NobXoM1zUk8oXSPb8mMbN7neHDpFaxEyMP-rBodSWCcvTplR9gHYaNyTvpZZz4eOBiWc2CMsStEd2Fvpck1-ve4-65T28u3G_nKpT9gHDGeJmPs" group-title="Brazil - Uncategorized",Rede Brasil
-https://astatv.karaa.web.id/api/s/332.m3u8
-#EXTINF:-1 tvg-id="333" tvg-name="Rede Mais" tvg-logo="https://astatv.karaa.web.id/api/lg?t=A-XF2-DCadRzcLHWS_xnDuyJchZ80_rPVzFxN3-9lXmXtSyaUyTrZc2EGKvKPg8K6k0V4TaxG_LTB5SxLxhVfwJZuh3W3TYvBYdaxdgsKp18ss9D4_123YcfZk531g2wi09ucEjanbBvINmRzQXCNQ8rOncz3HF0KU3rkpmFy7-wxQIFKpQ2WSMmf9FHwjxRi4jm5-mtFGOBgWv9SiEkCifzsDmNFW5UbdI4mbfOCpc" group-title="Brazil - Uncategorized",Rede Mais
-https://astatv.karaa.web.id/api/s/333.m3u8
-#EXTINF:-1 tvg-id="335" tvg-name="Rede NGT" tvg-logo="https://astatv.karaa.web.id/api/lg?t=yJc3MfccK3RDIcmZ5KYlM2L2jMo78qXSiFFsqjv8r5hzQUoQGtap1clpwtB_eZNbzO5UVd0cSGAFL45m6vH1UIyzHz7dtBE2gH48KjserJRN5F46auvoAdcFqa0Wk23K-NcmYTOWqSGz3-FZpmyqhe0Ofmct8cK8_g0FfS8qBhvmI8109lRKLasNdNB0sfMPIPq_S7gOaEYsfLFheE7SlsFojnM-gMv-KS13k4Dxjzs" group-title="Brazil - Uncategorized",Rede NGT
-https://astatv.karaa.web.id/api/s/335.m3u8
-#EXTINF:-1 tvg-id="337" tvg-name="Rede SPTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=vJ0yHdc7KtvjRo8HciSjSqomLvlCv9EjsqKa2VGYyl60kHpNnR6Aq3JX7WX5ODrCNdnVaFu1Zx_p1j71KcK2PcGq2CgxGyyWuNVMWRztOYtmkx2v_jAkuY1DY_8NyxO0lzn6W5DfJqQEA_ioklD7WvpuTma-zrTGIP5tSIY0JZIAltxqrgoMqURHvXffkNBCNAJM0ki1EkBTZnc4r9olXNsJ9wp5tn87C_h4f-nJ8Rg" group-title="Brazil - Uncategorized",Rede SPTV
-https://astatv.karaa.web.id/api/s/337.m3u8
-#EXTINF:-1 tvg-id="339" tvg-name="Rede UTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=HIsjXmFonT2-V5qON_pqNim1QT4zWw6Hg1E3a82_GKJZqw0TpCinmjO73Q2-z32PULKybftQGWScXFwT1oP3JCNWCwTxvtrnSmjMwY-UX0JI-5aoq4EaZHY5vAeF-bj4TYIWatJCvdDbEpgBkXVJbv5hQpwIHBBYgsfXbz89VBrbI4OsbVQhk8oYBoKAwNxElhJof-3D4-hgiHtCo1w58vTCU50IcsVWWVhHYC6ABjU" group-title="Brazil - Uncategorized",Rede UTV
-https://astatv.karaa.web.id/api/s/339.m3u8
-#EXTINF:-1 tvg-id="340" tvg-name="SBT Interior" tvg-logo="https://astatv.karaa.web.id/api/lg?t=LsDCrdIBqzpYHeGuhwXZ-SlYN0pEGoza8Dsu0hkmH7wAJr0c-MCMl-04XmBMSXfMuM2jTPuVeRljk4fBSzJJIc-ko6e1_-1nKuZ4zHWdWsPC-Yx2fRYxB1vCcCTeLKE8zvNEnRp_N_cQTgzrJS-NuxIBcOvdnLA_vckOwe_u9OIIPplbX5SscIjCgR5I2kOnwuxubnuEVT0bkk8n_L7W2BEJhE2-3rOA76kdUktwJaE" group-title="Brazil - Uncategorized",SBT Interior
-https://astatv.karaa.web.id/api/s/340.m3u8
-#EXTINF:-1 tvg-id="341" tvg-name="SIC TV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3AAXtQon-ifXZqxILGncNkZywbgZSyOOWJ66m_juHKGw9JnsYvZT88DL9mWWfkMKlqqZDGLI9R7GTd6-Jhn0IgRgEs2QJoajj6cY4pOe2sDynm32_X81l6j81ZWmL-ZCK8uioR6g4dd4pnY5MWX4pLmu1SESBoJ16NeSxE96f6w4jz8PglhAKVydb5FR-XVWKaG5yjC5oTujNBTrgsWIuS1AbOo7TXKg4WRQfOmDivc" group-title="Brazil - Uncategorized",SIC TV
-https://astatv.karaa.web.id/api/s/341.m3u8
-#EXTINF:-1 tvg-id="398" tvg-name="TCM 10 HD" tvg-logo="https://astatv.karaa.web.id/api/lg?t=KX8I-fLg-jtZpLxremrrpPW63Scsn9HNqkNg-bIQwrNhncin6NmDF7qYluibkzccrjbE5P2wlAUM2TxxXkwzJ4y-eyMdM0ZCViZtSie8Cb9hF2QIfsLaGMptdf5_TGMrUPs_InfpdYJ8CbcP3L4jfcOc6Cv7tDva7ZMvjbWcde4vr6sG5XuB30B9cWshnbU10HK8vMIXovyJYMrlwTXIaAekWIU87-Z4DiPh1sqNQhk" group-title="Brazil - Uncategorized",TCM 10 HD
-https://astatv.karaa.web.id/api/s/398.m3u8
-#EXTINF:-1 tvg-id="431" tvg-name="Terra Viva" tvg-logo="https://astatv.karaa.web.id/api/lg?t=lAZYiBkZOqeOpRsHbeDkc5ctSeA3rtZLkNkOYdJL1msmBo7IYVI5Vb26Tkg4riweUZio6xobaiXXzawLvImtqnIIqTsDfg16s5MesBuOp3Y6MGYtuyoAm7BIRR1tf8Cl2dQmbOGTIs0dGztS7uEkSn2iITPKHEeN2puGn8qbiD2-9hD7rQdow5JubCCMzhXnnHQE2WUzY83cSplRaTDtHGA3xM5_wVnGgXfM3tHQNl8" group-title="Brazil - Uncategorized",Terra Viva
-https://astatv.karaa.web.id/api/s/431.m3u8
-#EXTINF:-1 tvg-id="399" tvg-name="TV A Folha" tvg-logo="https://astatv.karaa.web.id/api/lg?t=RBPibjeApp6SCPxHWWqXJ8EAUyBYmWerKzRewWgt13s1TaSXyO7hAqcqaqBhPFeOyPHEKR7TnFMUbYg1m_NonJCdz-F9d0YhD512ynURuyDat7LunWS9Pmd6Fk6U3XrI0WAn77edhGoISc-PY1faJT4naaZqY3FS1Tdvdqj_ckeH7ISVQAAIre5pwB-prXBT3pKhuG_86ial7XKvnAfRhymk1KtbMNd-rk--a_T1lBA" group-title="Brazil - Uncategorized",TV A Folha
-https://astatv.karaa.web.id/api/s/399.m3u8
-#EXTINF:-1 tvg-id="401" tvg-name="TV Aldeia" tvg-logo="https://astatv.karaa.web.id/api/lg?t=fflSm35tAEFLkYiuRHlBsYBwWD0f9ySMPfo-_W3yeFJt6bcluYmOzO9G-r90YAKAYMhAZ40znHS2GIBnR41y-RP_mZSIkPZRYgysxoN9Buq3g__9wvHPlLyyOq-RJqdyI5kz4_B4pf_qwvHfyMrMUCoKKUL2vdNJG5E_L8GWTVmih7cVsZ2JIMHt6-tnqYdrmI8GQZ7KE0NPwnWXtc6ID2117mVcm6JU8JH2tnARzbc" group-title="Brazil - Uncategorized",TV Aldeia
-https://astatv.karaa.web.id/api/s/401.m3u8
-#EXTINF:-1 tvg-id="402" tvg-name="TV Boqueirão" tvg-logo="https://astatv.karaa.web.id/api/lg?t=JgXH71djSGjbB30MxCp9RN5LmtsPeEtJrL9wEX1WJebjoL3cqihfV6KY5CLCPgVAaxBnNWDxdkKbm6TKbU47rVpnO_EPauMh-IoIbSmssy2baLnYJ8NPAhOPS2ITgs7kru8xttYx2QB391yFF9DRlFoqadOJHna3zhdAza70e0vfS8yonMAA2VOLg_Hji3my9S3ETevWmSJ2vnUDas_ArpGSnonCl1FfUYEguLHErY8" group-title="Brazil - Uncategorized",TV Boqueirão
-https://astatv.karaa.web.id/api/s/402.m3u8
-#EXTINF:-1 tvg-id="407" tvg-name="TV Cidade Verde" tvg-logo="https://astatv.karaa.web.id/api/lg?t=3E87aoKftVEfpT0UXSFj_QWqDoyoq9P7FswTX9MycYlRzaoEm00XNpphkuhhBDEWmRdkeHIS4i4_bOtQAoHsMYO0LgIM4Qo9Wx0W2t_OFeddcir_j5HyVyqZVcVn4XvLnU2PSaNFs9RSuXMRa-seoKS-rTVkn5zPVz3JSSPM4PxmmPFKDYk0V0PIBIT-omvWUCMgpe1KeDq7DvW2iPtDwYfyM2Jy7rfbWekxl561fVk" group-title="Brazil - Uncategorized",TV Cidade Verde
-https://astatv.karaa.web.id/api/s/407.m3u8
-#EXTINF:-1 tvg-id="422" tvg-name="TV Clube" tvg-logo="https://astatv.karaa.web.id/api/lg?t=Bwek4zWy-wRGWbeyBsbHPUpUvDub32jE4WshUkrfExkZfZC0LtIZAPYrdgzBAWz2zhcnhpJ31RIZoZL5G-7-crN3zFbxsD7v_zK6surVYwiXGSAVG-hEz5KpwfSDeMx6-UC_ycPTPpvT4UFNRkPJLi0f1jBm1t9qmGvl5BhgTHIGfKc1qzIng9eYhsGvCUW294xOiB0W6aXxsWiqgWrIk9TuFRTN9ahRUHl3c-_f30U" group-title="Brazil - Uncategorized",TV Clube
-https://astatv.karaa.web.id/api/s/422.m3u8
-#EXTINF:-1 tvg-id="417" tvg-name="TV Guaraparí" tvg-logo="https://astatv.karaa.web.id/api/lg?t=6Fc7TOKKL_d5lUxyIgvQQY0DOmabwFdshj2EUip31ajBLDLU4yMH4kB1vMKwlHLteyY-wCJJ2xz6xDAGCma-VtkwS4JCDswE3EvPwB5i315ulXGEtemP0e8cFys4seDyH-jHTS5xlilQYP2x6BjsLhikUnnOMhDXjayfdharHPXYL2dc6xjTZCHw9iH1qIuj326Cs26UgV2pdW2lfn-clDdflgbdfRC8iYHvqG8JPUg" group-title="Brazil - Uncategorized",TV Guaraparí
-https://astatv.karaa.web.id/api/s/417.m3u8
-#EXTINF:-1 tvg-id="414" tvg-name="TV Mais Maricá" tvg-logo="https://astatv.karaa.web.id/api/lg?t=2DH4dzQnKVusag2jlIWQUHpNlZ7zqbj0zQgE9IzshiAjT_OG1nQXR_yGAJdfe2B8tcte3s7wY2SXe1m3rSXK7r8bSZHn87CGRruMuJV7kkMdh8sR5RerpWHEAX_HM_pqx-WHcjMakFjZ14Bo4nt3MyFE-EhR3abYLRFgBJmqlJWrtBk3WWS8Jxg99dOjxCh0_gy61sqzo7xURnhKKWjLrMut-VHe5PYZZStDlAGoDag" group-title="Brazil - Uncategorized",TV Mais Maricá
-https://astatv.karaa.web.id/api/s/414.m3u8
-#EXTINF:-1 tvg-id="413" tvg-name="TV Marajoara" tvg-logo="https://astatv.karaa.web.id/api/lg?t=RE-B4Oj_mThZyFUCMNLZdZ9UrG_Q-UI2OLVenBxuZ8OM23y5nYpISLFSLgt401wB6NVKRTbB3YRUAjuk5gdfxptKS2czvRYmrah0TWM8769ej1VoBtHhnfivFBdhf6Q4HTkrsD0YqMDRpWvSwrMhoPBHkF84cPyQLECbrM3DQOdXpetmCjO6jZPT94mjSlOGubuwSw18mC2jrZsr3JU-g3-cBcvBN2M9kn9W96lTWFU" group-title="Brazil - Uncategorized",TV Marajoara
-https://astatv.karaa.web.id/api/s/413.m3u8
-#EXTINF:-1 tvg-id="424" tvg-name="TV Passo Fundo" tvg-logo="https://astatv.karaa.web.id/api/lg?t=y52CQzz4sajROFEh2qmHlxIlDrCdux_dszB6cbYkqHLUalM1zHvkC-mecNDPg5bhWE6JpHUq-djAOtM2So-1gn5GqYuYzAp9kyBm5lHGup9YRID8h5MUpLiWSZOs3TBKpifPED6MKIgcPRSkdJM80OnuAsIkJMSQV_ufsg6OHGECj6oAuxXPgW9_-8y1HOLjuD2TPXkQWEgxzb5qI5GEQU0k2moo0M-bHdAI6LeqP-4" group-title="Brazil - Uncategorized",TV Passo Fundo
-https://astatv.karaa.web.id/api/s/424.m3u8
-#EXTINF:-1 tvg-id="425" tvg-name="TV Rio Preto" tvg-logo="https://astatv.karaa.web.id/api/lg?t=2SPfA0Kpfg32-HF-RO0rsmmL3iGN5_7ry1t-qBE9WVVWSmr2Rcp94DIxQoTzRHyanfoE9HaCx1_obCO9aO1YTYJOSwVCYmGQ9_MqF2ZeW65GhfmxMuPDnSoeliF-MZ2hULwQcJT1OTi0DjsIK_FzxccNlIrnLMX3gQEZwkZeNTFzByg5hlPrtK1X2h-Zg2a0CO3sIDhXEmvEqZuuzWcjlj0os0t7JmMUbqLVqhhbr48" group-title="Brazil - Uncategorized",TV Rio Preto
-https://astatv.karaa.web.id/api/s/425.m3u8
-#EXTINF:-1 tvg-id="427" tvg-name="TV Sim Cachoeiro" tvg-logo="https://astatv.karaa.web.id/api/lg?t=-zA1yC7646CRGOGIh2X_CUZvHIsWZrCMzJogiYs7_VHIwvyGXHi9fKT7MkyY0XbS9JJMJ6IclPe7SwOdtjUmacp7frefVgHL8mg590O4V5_n-5FXcrxxAhbxnvyDSfkUa2beH7RVUfYU6xqmdrqAR65mXvzEkAWPhAFLrku7n--4WJ5R56OfGrXKOmBq8ovWquM7CSUOCghYAlI0zPa_l9k0U9Celp3WbzCv-RsPJhQ" group-title="Brazil - Uncategorized",TV Sim Cachoeiro
-https://astatv.karaa.web.id/api/s/427.m3u8
-#EXTINF:-1 tvg-id="430" tvg-name="TVídeoNews" tvg-logo="https://astatv.karaa.web.id/api/lg?t=C-bsRf7eER3RKxmlw9kOZLa3aXszi9b6l1dYpURbCekE32f2VM-mETlnwxFJViEAgpfeZQW7hyyvWZqT3yeERNTTs7-g_znSHmBhllJKdG-75eDiksMLuQ0uZ-zxUFcVtBH-NRwOtOyQ6R5iPGDTCIKtARcFz5tggI9u5Nqe6Ln13SBaxYXMFHYkDR082t-s9l5gk0PHrIpwi93Gwx09a0t7sUOfodntM-yST8sbNzw" group-title="Brazil - Uncategorized",TVídeoNews
-https://astatv.karaa.web.id/api/s/430.m3u8
-#EXTINF:-1 tvg-id="429" tvg-name="TVNBN" tvg-logo="https://astatv.karaa.web.id/api/lg?t=AEwwI5NKEIJW_kCDZw8EGsj4bKHSdKaUO1I8S0NPqpuVkHLVpuoLoInayZxZ2FxRXXbRvUA1JI34878LecPY0zvhrUaEFPv0oyajCNXub-E8BHE_vpbG5L-MGvQHdHtJ7HRMB66qyizai4_3V97AmLEk_dTZEZ4oCxPon2YC2tohuiJI3W1Qu4rM-r2soCfpF_J_fP8TaVodxVvReQUJRcAeZ3H6-1YNWYR9M_akgzU" group-title="Brazil - Uncategorized",TVNBN
-https://astatv.karaa.web.id/api/s/429.m3u8
-#EXTINF:-1 tvg-id="4444" tvg-name="CTV Sport" tvg-logo="https://astatv.karaa.web.id/api/lg?t=SMEiqiOp1OZF89YHaGnW4Jv8t4TaPrvQOGrwfT12UUGWuketa_mAlJhUW2BVhZi635prJvsZkG_1IKCdpNkoyIonWGY4sB9tHQJuYYrwh5K-3O_bjUjFDMaoQMl-BOvrkEWrH9AEibSRyhZYHXQc7OWHEW8BjvEF-xo-ytCfA56v3NLWWv_COP3aBopkbvKky4rLt1ufyVm7oobpHENUEczQ-3d3bBiLvAlvc0dOUQM" group-title="Canada - Sports",CTV Sport
-https://astatv.karaa.web.id/api/s/4444.m3u8
-#EXTINF:-1 tvg-id="234" tvg-name="TSN Sports 1" tvg-logo="https://astatv.karaa.web.id/api/lg?t=W_dI1shTP58c-8cf-W1vwRaH8gRB-vVYS4yGO-hAk06kB0G8zxjCiHzDtOdtdy9oki8hmp8Q78sdDYnm-4RljSNgaq8Tn2XGTkuo2_fhnwt2dfeu7yE9iuvV5XTcQUeBX6WM_dGE_-FNJoh7vpOV-mLHuAGGqZd5ZayHss5KFmSK8Ctc5s4UkfSw6FJaszzeKsz8h165cLGDda13w6SPiujtgc76rhRjsHVKM0CtWjU" group-title="Canada - Sports",TSN Sports 1
-https://astatv.karaa.web.id/api/s/234.mpd
-#EXTINF:-1 tvg-id="4385" tvg-name="TSN Sports 2" tvg-logo="https://astatv.karaa.web.id/api/lg?t=1jxeXgL8au1OmvuOUv-OV-2P7CtCly5nc4kxqjEXSPEg67YDh2aU1TDG7NaGjQhZ25wZuxyWlWiMrWysfz-zxdtXuS-oBumIcC_JrwPbNFcaYFJNNxm2Q9lhQ5zdKndPfIgG4BLPcxXJF7mzS5qvzPrhy3qQeGrAlY6P20M1fFlZv9IThgsbghLIzGlyfKCTLPraL3zWBR4keHWQR_08CLH0pBRtu2XWQhbZ87_Wtos" group-title="Canada - Sports",TSN Sports 2
-https://astatv.karaa.web.id/api/s/4385.mpd
-#EXTINF:-1 tvg-id="236" tvg-name="TSN Sports 3" tvg-logo="https://astatv.karaa.web.id/api/lg?t=duBl6V6DqKJJZEZ2mqmb16SmcV5OHQ_-ZNEKnP5nxlls0LCZCuTcViV-DLF3gShJSz7iNC7bdMGpyk84mv62mPbKBBg1zi0UYa9QuLYDWj7mbsYrS3KqXRkjSqPZefYTaGlfi30RjoTD9KsYbiDKaCTLXX7SDmXLAAd3_w_AxlUq0zMOPrSKiIVtwj6wYpTkjyObKXHV5JCrgVFLfXE5ocrwOAgJcU1GmlbY4_kk_wY" group-title="Canada - Sports",TSN Sports 3
-https://astatv.karaa.web.id/api/s/236.mpd
-#EXTINF:-1 tvg-id="237" tvg-name="TSN Sports 4" tvg-logo="https://astatv.karaa.web.id/api/lg?t=BEfkD-M3eJ5dm_wQrFtbbiCwiX5VlFM22KXix76HFJ50OLSC13Q9ofWQ_DOx22XKczwuQN2Gj2Yc4RO0q1BsB3DOq2jK-dIVfpVau5liriGXB5RFrWypDHL3L7kSHR1kuBQm78VzEEalmLCOV6CX1AVZtldQ81JC2TGyI4guW-xWx-qf4EmqAMnWvuZLek_tF_ggHXj4Slsi-obiD-kxOECC0mE7VW1pJsNPb53_Xwo" group-title="Canada - Sports",TSN Sports 4
-#EXTVLCOPT:http-referrer=none
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0
-https://astatv.karaa.web.id/api/s/237.mpd
-#EXTINF:-1 tvg-id="238" tvg-name="TSN Sports 5" tvg-logo="https://astatv.karaa.web.id/api/lg?t=0C5EACxyWPJUGTkSCzvhYkiixaiWSEeCL9BBhGkFdvZNSxcKrm31RzpLl-1-iVDyNTHCsH2vbLQNAkUqIyUIWWxopsQ42u7Wey4PzgRrtAGE5g1eHhTc3otOp9oLMHYIw0dSMqO1KPcFx316JNe7FdWTjArXqm8l-cWQ0F9tQ0Cyc3M_UBFexqhxdJP5b1JEk-vrxO17yrbGynkduJuZR-IbN0pZBRv3DIyJWxxsGQI" group-title="Canada - Sports",TSN Sports 5
-https://astatv.karaa.web.id/api/s/238.mpd
-#EXTINF:-1 tvg-id="209" tvg-name="TNT Sports 1" tvg-logo="https://astatv.karaa.web.id/api/lg?t=LMs63j2Efx7-8lNnCVDcoOCqRgfFSYPVn4_5--2ffGO8-rXWrbGkixU_0joN1USR16SQ4aG_D5iDD_Fecrnh1bf00vMGY1IQKsQ5770tDYvXCE6Vpn8pQqEQdTm-pPQEofsGwjkKodj7M--nLIOm9hn5ypt-K6dNZ95_I9zr_tJBv79Kt-8EalrdQU4KZDLdZecM6XEQL6Zk5SWnpZzfjYanyvdLSh0N8ZhZh2O4QTw" group-title="United Kingdom - Sports",TNT Sports 1
-https://astatv.karaa.web.id/api/s/209.mpd
-#EXTINF:-1 tvg-id="210" tvg-name="TNT Sports 2" tvg-logo="https://astatv.karaa.web.id/api/lg?t=EqXsaCGT1DiWIg-j0jOo9eWTA1yFJbGf1qYRCeLZa9V6hsbLh3EDD2mrTsI6Zsawgfk3mNxujYzFsd7AFqh_EKiCZ1SpWRqmdQOJz09l9WqT3tfAc2q4_0jW7XpXRuwryV1CHRiRMHCzQg9DhkHP8z57P6CMu_Muy8uCMUVhcAqsv0aspa7SJ992WI1VLtX2-Xx3x5-3em1WEMxXTem_5aoTyIb3-KOu8TBVNccqegY" group-title="United Kingdom - Sports",TNT Sports 2
-https://astatv.karaa.web.id/api/s/210.mpd
-#EXTINF:-1 tvg-id="211" tvg-name="TNT Sports 3" tvg-logo="https://astatv.karaa.web.id/api/lg?t=p-scqQhTR80UKKFHbePpKfT_LKYy3_ds9nQnJ9_WtYJASq1V_vysjt4caiOQ1o4OwbBT4mnORD57mpCz_n1T8FiCnjqR2-7aBU6lVIFUTjtGo9gfRkSHJNjvb1jUhnoBlyzpSlzmKyJ6u6tgDSa0GiFg_LPqzv2cnYYHpA_wQp3dYDtR7gxbKUAtzrr_nZecvS3rClkyr8Tep6ZfjbeM8_50kwq5YBYi1a2jGqAmg_E" group-title="United Kingdom - Sports",TNT Sports 3
-https://astatv.karaa.web.id/api/s/211.mpd
-#EXTINF:-1 tvg-id="212" tvg-name="TNT Sports 4" tvg-logo="https://astatv.karaa.web.id/api/lg?t=XuDH4lO0omqi0qRK3Zx3u6o4EvhW3Z13X5QzlxRFxGipgf_O5bcXx4iUTSO2sqC9pzbW9p4Q1tm7QEl8Fr8OMSs9yjpn_YkfI9lPwD_PajD53thgeLhXCKBsziQHrnu-8fNafvhEiMvCTuvHihFoPyXAgFhUM3j-VWXfFtnxYEWU7FmMdZNz80p7hEkKG2oUrGY80VcPRvcMp133gLicwXnWM7XV-SYAAqHoCDjUhOU" group-title="United Kingdom - Sports",TNT Sports 4
-https://astatv.karaa.web.id/api/s/212.mpd
-#EXTINF:-1 tvg-id="619" tvg-name="360 TV HD" tvg-logo="https://astatv.karaa.web.id/api/lg?t=7tdkcYSYZO8aLb_A6B5TheKoXsdtPu-71AOSbU3GPM1zNjkSwho_492clNK9j3ch8lBQT4K-I9knhIWeLOwPIDpbeABD9XYlOZNxMCGkyyPYL5C79wtW4fXvnbH4wCiC6oJqv2eB2WpTJoQim51aYRSDzmaJUMsW3WcRWo4qIKnFGne1Zk_0FNIhivgQTMepY-1gXGcxrKevLA4s2fmGD_o3cquiKdoE0-IEv975Dw0" group-title="United Kingdom - Uncategorized",360 TV HD
-https://astatv.karaa.web.id/api/s/619.m3u8
-#EXTINF:-1 tvg-id="623" tvg-name="CBS tv" tvg-logo="https://astatv.karaa.web.id/api/lg?t=R-aOZwL6nqpGrEZadPDHQaTT4qrHo6CvUrP3YRUlA428gTOXJvOzgSUg50I-hVzORLjv_KB8n3ni1-4Hqj8ie7laI9bHdzIVBvtdSi9xlbHndNMmUt1nelpI1o80fL2CH_8LLn0_2944ghTHDaIo0Q-lG7yyUH4PlBbrc9Gk6FfYZDsxq8AwZJEMix_cUHNQgIGCydjZbEhoeoPAP733OoKrFM9gPXeh1F6g0-CZvhI" group-title="United Kingdom - Uncategorized",CBS tv
-https://astatv.karaa.web.id/api/s/623.m3u8
-#EXTINF:-1 tvg-id="622" tvg-name="Channel S" tvg-logo="https://astatv.karaa.web.id/api/lg?t=a3JfpdKuYgyXGw4cWgY1GOuy9Gh62CMDawlT1G0VsRwZUg0AgM2AQnqSclR5aP_RGKWVjgoRm0iSOnSELAzPxK4XQOkxkFCv5fe8B6h5W6FUBYFxTeyRYt6AWrRWXE-ZtTReoxXDVh4ERlmsAxzEQqb5A5GJlvtV0D3gsFp7jTdUJOXy_UoYf166VtMWmEjI92qD16nCAXkD4Ci0_Tc44NY6tdnlI3WISURkn019Xss" group-title="United Kingdom - Uncategorized",Channel S
-https://astatv.karaa.web.id/api/s/622.m3u8
-#EXTINF:-1 tvg-id="703" tvg-name="FOX News" tvg-logo="https://astatv.karaa.web.id/api/lg?t=xfWY1U9HPqIouMf9hfM1ldYT2hcueJNaRGUOJkcLcN7N835iPMObuKhyU4RPcx_PcVEjItH78HPM1-SPscM-UCZf4ztb5nG8zsXBP5Qlrx6MrHzom-gPJSKMkXR63Vz9-lBMaZKATW-E7PjECWT_-Ygn43Xvh_Mc6FbrL5pccjuzdQPyQIpv7KkJ7okX6YiZBhHsrj4nXXjM8pr-YVYhKDqSvKuZh0ng8xKxf0dHXgE" group-title="United Kingdom - Uncategorized",FOX News
-https://astatv.karaa.web.id/api/s/703.m3u8
-#EXTINF:-1 tvg-id="625" tvg-name="iLol Funny" tvg-logo="https://astatv.karaa.web.id/api/lg?t=0-PdsrSOOJ7sIA04tv4w3-gzVklPuMTGpI_wXRH3YpR31MqgEUFfXEUh0WNECRs90zv8MycoQAzy1OPT9YI8MOMupdKf97KIF90QrgBO4dC7gfYn8gte0FvtbY1dSCLB2rC5xYL4jzvQTvl7qaA3_SYeJ62Ty7PvDiy1WmhV2rBeBLd5cxU7suAqrbThcpR55eteHd3JyKNpWKVF8rLJ-wLWwQQlvJmCQBOYPvl4Cw0" group-title="United Kingdom - Uncategorized",iLol Funny
-https://astatv.karaa.web.id/api/s/625.m3u8
-#EXTINF:-1 tvg-id="620" tvg-name="Sky News Arabia" tvg-logo="https://astatv.karaa.web.id/api/lg?t=sfSijI-Q6WGTaOXO5Pg4n89Hacatiuy_1TsZSOW6SUE7HOJSU4PiHsVyN6I7PozqOFH8h7mkDVgLVDaiaglzkhxuFRsltXEUR66JHnxjAn4tT857feE4eZdEPiYZqT0ueB9YhjHqSVh9f6rwrGfmeuC2d2R3OaZaaUvtEcBKN0s1o3ki7Z2RZsEgRXUGkaHQ-G96Ex_6zuD9LDtQ3hMXFQIn4W6Hu6cGcXbxl1JElpY" group-title="United Kingdom - Uncategorized",Sky News Arabia
-https://astatv.karaa.web.id/api/s/620.m3u8
-#EXTINF:-1 tvg-id="10" tvg-name="GTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=yL4w8EiK-kyatcXnGT-WP3-oWi3lrpQCcC8wS0QmjxosyW9NMmIlq5n6-mp97U9OkytPiv8GoGTbW15OSyWY1y3R5QnjN05uDYHwKq44adKfUGNqdhv6gaqKA88YA0GBMFmSle4XJ595g7O0DFrt_Ice-KE4KK5LZEaZGjJGayH1XnKCwCPrgJxLdDno2joRFGYCIF7eQIi3sa4bw_xSRn0bOeAlrw9SeDRx5uvToms" group-title="Indonesia - Entertainment",GTV
-https://astatv.karaa.web.id/api/s/10.m3u8
-#EXTINF:-1 tvg-id="2831" tvg-name="MD.tv" tvg-logo="https://astatv.karaa.web.id/api/lg?t=T84ivsDYfE7yblm6kcfG-3sqqkOhg7EnyslCYEa_NO_q02C3ucATAs9tySb5InJ2MTwOoHFh803ivHFmK7ClBhcGiKnFgivbWMlkkChEXo1gSfNImd0uHefRfiQTenzoa_I5G-nnLD-oNSfHPWD7DqcDUZ3UOcQUhnACj53vPm_aw7bS_J7-7TzAhHuQGnJw8rA7FkEhKtbrejtlp-VYbpSPfzVLDm8YvpjISOVMeUA" group-title="Indonesia - Entertainment",MD.tv
-https://astatv.karaa.web.id/api/s/2831.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="MNCTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=vGkexJDyRga2YMBDBJ9zXz0gvdIyVzTtb_tm1BujsVqlwtYGG9DkiMBfAKqdqCcqnc9m3S6fk-xKY4aQVViTJY_auZlfRe5vZ8AzuPlD2OrYK0aiFvjKE7HvPfk5sIOuTsl7_2kkDsivg7Pd7ctl2xHAxSrrAW0F9hqYf6sVKV7Qsxl-Ka9DMF1NMccejG1MqBQvEQ67n1E6GZQQC-M8QGfeuBIvNJOQjUkBrt2Y8ho" group-title="Indonesia - Entertainment",MNCTV
-https://astatv.karaa.web.id/api/s/9.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="RCTI" tvg-logo="https://astatv.karaa.web.id/api/lg?t=bPM1EIhuln38ap84m6bl3UhU7zYtLENMwVqkqmSxsl9fJ207xf8TfWVy8BPPKP7vDUjwvHMqUR79jijIUifScS56GBEGB9GIFHACGisRp5gdP-qEMX7y8KewvS6ijTlnwr3qkTlACBa3_v5ArVqOtXKdOokuQxa1NHS6NSTakFWTcqeivj_mzeWMjcb8VocBq-FbulS10XjBOzmf6eFZ_L02JWT_SvtfIsWJYQy3sfk" group-title="Indonesia - Entertainment",RCTI
-https://astatv.karaa.web.id/api/s/6.m3u8
-#EXTINF:-1 tvg-id="1053" tvg-name="Indosiar" tvg-logo="https://astatv.karaa.web.id/api/lg?t=wyBhicDWxOtanWoFRO25iCaBvEQk56YqKBJAa9WfpbYKbJdXoS7Vp9iQh9691NxELitWWKjavKJS1Z387kl6IfY0h5tQZDJpsaVRv9AHtw1wLFIX_OWJ_68GZPhXE4wnA-240_JD2Y5_hxHDSupt2i6ax6hmYCX0XljVZ5NH-xyHAlQ2dCHr5LwIJGR2XMO6l952eO-C8aPu6GFuJ2BgHyxJrJOhp57P9rjL4S3DSLM" group-title="Indonesia - Entertainment",Indosiar
-https://astatv.karaa.web.id/api/s/1053.m3u8
-#EXTINF:-1 tvg-id="950" tvg-name="mOji" tvg-logo="https://astatv.karaa.web.id/api/lg?t=31oJ8hJHMdkxYKi_46r57osRWILagF19cH0k4JtGKWPGNL52a1TnILKR_4BcM8tSD3frmI04l2SYih_3lSw5z0pXe_ERLdV0Vy4U7Sc-xT-bu0hvoGTIjSu8-F4WZSyeA73xaIrA4NWb0mEDyvSvo0EualuoDfm1cO2sCQmLvWJhkNDWSvB0-TyAIqylHovj0nXmTeq0zxfaXp2qfMsiKnH_cuJUVjDEtNXwLgjIgHM" group-title="Indonesia - Entertainment",mOji
-https://astatv.karaa.web.id/api/s/950.m3u8
-#EXTINF:-1 tvg-id="871" tvg-name="SCTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=sxatuNIX-YCQGRB2nKkHkduXiS_r8mk7KUVoMUjoENpQAIV3bzrFHdRRfmnlwlJsiqI5xgWx2Nzk2PjHf6fmQMVJh3A5JV8k7K7hvsB0LgcZMxelHWBdfAo6_MIerm1WLX6oP7niVGzwlJNvo54VWhdDmvWMzjxHJXtL8CmV0qrqD_cIWe2dWX1eXigfFadHrRM2uYR1d7BBKVPI8Ry07My0423eQEISP5TR1oiyC9U" group-title="Indonesia - Entertainment",SCTV
+#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/sctv.png" group-title="Channel Vision+",SCTV
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://op-group1-swiftservehd-1.dens.tv/h/h217/02.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/INDOSIAR_Logo.png/1280px-INDOSIAR_Logo.png" group-title="Channel Vision+",INDOSIAR
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://op-group1-swiftservehd-1.dens.tv/h/h235/02.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/446/353446-SNAPSHOT-l.png" group-title="Channel Vision+",MNCTV
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000106/1024.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/447/353447-SNAPSHOT-l.png" group-title="Channel Vision+",GTV
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000113/1024.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/445/353445-SNAPSHOT-l.png" group-title="Channel Vision+",RCTI
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69646b755f3130303030303030303030:e4a2359b05563399f1d9adfce641724a
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000143/1024.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/171/438171-SNAPSHOT-l.png" group-title="Channel Vision+",ANTV
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000022/1024.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/176/438176-SNAPSHOT-l.png" group-title="Channel Vision+",Trans 7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69646b755f3130303030303030303030:e4a2359b05563399f1d9adfce641724a
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000008/1024.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.visionplus.id/images/repository/175/438175-SNAPSHOT-l.png" group-title="Channel Vision+",Trans TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+http://202.80.222.20/cdn/iptv/Tvod/001/channel2000009/1024.m3u8
+#EXTINF:-1 tvg-id="871" tvg-name="SCTV" tvg-logo="
+#EXTINF:-1 tvg-id="2667" tvg-name="Animal Planet" tvg-logo="https://astatv.karaa.web.id/api/lg?t=kUBS1UXF6I9xa9bNxg3Sv7JFL2OkpgcmnnBxfKjJdIdwQW-ENsgrkXCf0RelgUNG6ZfOW5MvNeXfTUthZ0g55MK5MABwCqu0eFJo-oZJiwo2yWpj1A8BZ5M0J_UHqLQ87GVmo5vBdAESb5QZlTFoZZQxEzeU-P30bQ3To2EKQEq17zF-2WgfAeJPolkqGT4ZRsqMMmoki4iEHvYeLvwrK8GocNGJZkQaiLiaGpm_pTc" group-title="Indonesia - Knowledge",Animal Planet
+https://astatv.karaa.web.id/api/s/2667.m3u8https://astatv.karaa.web.id/api/lg?t=sxatuNIX-YCQGRB2nKkHkduXiS_r8mk7KUVoMUjoENpQAIV3bzrFHdRRfmnlwlJsiqI5xgWx2Nzk2PjHf6fmQMVJh3A5JV8k7K7hvsB0LgcZMxelHWBdfAo6_MIerm1WLX6oP7niVGzwlJNvo54VWhdDmvWMzjxHJXtL8CmV0qrqD_cIWe2dWX1eXigfFadHrRM2uYR1d7BBKVPI8Ry07My0423eQEISP5TR1oiyC9U" group-title="Indonesia - Entertainment",SCTV
 https://astatv.karaa.web.id/api/s/871.m3u8
 #EXTINF:-1 tvg-id="725" tvg-name="MNC Entertainment" tvg-logo="https://astatv.karaa.web.id/api/lg?t=fktEgAapslL-e4sRMhBM29hL-OX-2FlmuqjX6o4bbB_q1rPjE8ecknVPcgfqHZ64F8Z_nRNbgfxWPVOtfSev10ZRrsKlQ6lzyC4IYBaDTJN9NHJLH5_oxw_UgB1eWVtMyQRNYxDCFx1etaNJyWyn4IQWp1yb98VyVw4l6RLYGKYssTRJn5KQ6SybJfzxoKWma6zTMdSZW5EDWyfP7Eangw1YTzlq3_qVDZRzvt0HSTU" group-title="Indonesia - Entertainment",MNC Entertainment
 https://astatv.karaa.web.id/api/s/725.m3u8
-#EXTINF:-1 tvg-id="2667" tvg-name="Animal Planet" tvg-logo="https://astatv.karaa.web.id/api/lg?t=kUBS1UXF6I9xa9bNxg3Sv7JFL2OkpgcmnnBxfKjJdIdwQW-ENsgrkXCf0RelgUNG6ZfOW5MvNeXfTUthZ0g55MK5MABwCqu0eFJo-oZJiwo2yWpj1A8BZ5M0J_UHqLQ87GVmo5vBdAESb5QZlTFoZZQxEzeU-P30bQ3To2EKQEq17zF-2WgfAeJPolkqGT4ZRsqMMmoki4iEHvYeLvwrK8GocNGJZkQaiLiaGpm_pTc" group-title="Indonesia - Knowledge",Animal Planet
-https://astatv.karaa.web.id/api/s/2667.m3u8
 #EXTINF:-1 tvg-id="1157" tvg-name="Discovery Channel" tvg-logo="https://astatv.karaa.web.id/api/lg?t=k2Nvprckp-e1JIsfK-mKZ3m1LINHppPeUerRRm34rHSJVqLdcXFIIFsgwFAAWVK1ONo-xid5cPYKc2_fpgnEW91ZIfvdR58R7TKjeFGU5ZIMJ7sfBjPS6Bk99fZs_p_-vMwQQU1wyCHS5-lJFUsb8lGBPxeunakn4ky3BfyFJH5KeS-0FLNCt5U4jjjLSCiqdDVSRTkaW0I1Hda3LB3Rr2K8Q5iRmOW6ihdyxR4tH2w" group-title="Indonesia - Knowledge",Discovery Channel
 https://astatv.karaa.web.id/api/s/1157.m3u8
 #EXTINF:-1 tvg-id="1082" tvg-name="Love Nature V+" tvg-logo="https://astatv.karaa.web.id/api/lg?t=D5QEeNQ7LR0DhFwCg9-NLldGzS-GWu6pdNcdvLOE5JM19raIiHlDW-FmmAk7v6_E4QDHJxoASI8a3LT4CL4UFlIE7duCCDQLo093Wgkk6k2owPIOHg8qqLZNLGbU8Vtu18-92EyzZ2OLeVJMZeVaSRqO7_I-WcV4XsMFwhmtjYec8YRHJSPQIgQhiHrMuJf2ePQMIPgVvO29dSdSzAX2dKNM24t7lL-rJs5BdZkfPSk" group-title="Indonesia - Knowledge",Love Nature V+
